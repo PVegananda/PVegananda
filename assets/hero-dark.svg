@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="Hi, I'm Pasyah Vegananda - Full-Stack Web Architect and Applied AI Engineer">
+  <defs>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="52%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#131c33"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.35"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="18%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="85%" cy="80%" r="45%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridDark" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.28"/>
+    </pattern>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.86); }
+      }
+      @keyframes blinkCursor {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .pulse { animation: pulseDot 2.4s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+      .cursor { animation: blinkCursor 1.1s step-end infinite; }
+    </style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="958" height="278" rx="18" fill="url(#bgDark)" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="958" height="278" rx="18" fill="url(#gridDark)"/>
+  <rect x="1" y="1" width="958" height="278" rx="18" fill="url(#glowCyan)"/>
+  <rect x="1" y="1" width="958" height="278" rx="18" fill="url(#glowViolet)"/>
+
+  <!-- Status Chip -->
+  <rect x="44" y="34" width="332" height="26" rx="13" fill="#0f2922" stroke="#10b981" stroke-opacity="0.45" stroke-width="1"/>
+  <circle class="pulse" cx="60" cy="47" r="4.2" fill="#10b981"/>
+  <text x="72" y="51" class="mono" font-size="10.5" font-weight="600" fill="#6ee7b7" letter-spacing="0.6">AVAILABLE FOR WEB &amp; AI ENGINEERING</text>
+
+  <!-- Greeting Heading -->
+  <text x="44" y="106" class="sans" font-size="33" font-weight="800" fill="#f8fafc" letter-spacing="-0.6">
+    Hi, I'm <tspan fill="url(#nameGrad)">Pasyah Vegananda</tspan>
+  </text>
+
+  <!-- Role Subtitle -->
+  <text x="44" y="138" class="sans" font-size="16.5" font-weight="600" fill="#cbd5e1">
+    Full-Stack Web Architect &amp; Applied AI Engineer
+  </text>
+
+  <!-- Concise Engineering Summary -->
+  <text x="44" y="172" class="sans" font-size="13.2" fill="#94a3b8">
+    Architecting scalable enterprise web platforms (PHP 8.4 · Laravel 12 · React 19)
+  </text>
+  <text x="44" y="193" class="sans" font-size="13.2" fill="#94a3b8">
+    and deploying low-latency quantized ML inference pipelines (PyTorch · FP16 / INT8).
+  </text>
+
+  <!-- Bottom Meta Pills -->
+  <g transform="translate(44, 218)">
+    <rect x="0" y="0" width="144" height="26" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="14" y="17" class="mono" font-size="11" fill="#e2e8f0">Jakarta, ID · UTC+7</text>
+
+    <rect x="154" y="0" width="148" height="26" rx="7" fill="#0c2438" stroke="#0284c7" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="168" y="17" class="mono" font-size="11" fill="#7dd3fc">pvegananda.web.id</text>
+
+    <rect x="312" y="0" width="128" height="26" rx="7" fill="#1e1b38" stroke="#6366f1" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="326" y="17" class="mono" font-size="11" fill="#c7d2fe">@PVegananda</text>
+  </g>
+
+  <!-- Right Side: Dual-Core Telemetry Terminal Window -->
+  <g transform="translate(572, 32)">
+    <rect x="0" y="0" width="348" height="216" rx="12" fill="#0b1120" stroke="#334155" stroke-width="1.2"/>
+    <path d="M 0 12 Q 0 0 12 0 L 336 0 Q 348 0 348 12 L 348 32 L 0 32 Z" fill="#162033"/>
+    <line x1="0" y1="32" x2="348" y2="32" stroke="#334155" stroke-width="1"/>
+    <circle cx="18" cy="16" r="4.8" fill="#ef4444"/>
+    <circle cx="33" cy="16" r="4.8" fill="#f59e0b"/>
+    <circle cx="48" cy="16" r="4.8" fill="#10b981"/>
+    <text x="112" y="20" class="mono" font-size="10.8" fill="#94a3b8">pvegananda ~ core-stack</text>
+
+    <!-- Terminal Lines -->
+    <text x="18" y="56" class="mono" font-size="11.2" fill="#38bdf8">❯ <tspan fill="#f1f5f9">stack --verify --dual-core</tspan></text>
+    <text x="18" y="79" class="mono" font-size="11" fill="#10b981">✔ <tspan fill="#cbd5e1">Web  :</tspan> <tspan fill="#93c5fd">Laravel 12 · React 19 · TS</tspan></text>
+    <text x="18" y="100" class="mono" font-size="11" fill="#10b981">✔ <tspan fill="#cbd5e1">Data :</tspan> <tspan fill="#93c5fd">MySQL 8 · PostgreSQL · Docker</tspan></text>
+    <text x="18" y="121" class="mono" font-size="11" fill="#a855f7">◆ <tspan fill="#cbd5e1">AI   :</tspan> <tspan fill="#d8b4fe">PyTorch · HuggingFace · NLP</tspan></text>
+    <text x="18" y="142" class="mono" font-size="11" fill="#a855f7">◆ <tspan fill="#cbd5e1">Perf :</tspan> <tspan fill="#d8b4fe">FP16/INT8 Quant · &lt;100ms API</tspan></text>
+
+    <line x1="18" y1="158" x2="330" y2="158" stroke="#1e293b" stroke-width="1"/>
+    <text x="18" y="179" class="mono" font-size="11.2" fill="#38bdf8">❯ <tspan fill="#f1f5f9">telemetry --status</tspan></text>
+    <text x="18" y="199" class="mono" font-size="11" fill="#34d399">● Production Systems Online</text>
+    <rect class="cursor" x="206" y="189" width="7" height="12" fill="#38bdf8"/>
+  </g>
+</svg>
