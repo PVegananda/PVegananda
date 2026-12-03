@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" role="img" aria-label="Full-Stack Web">
+  <style>
+    @keyframes slashGlow { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+    .slash { animation: slashGlow 2.2s ease-in-out infinite; }
+  </style>
+  <polyline points="7.5 7.5 3 12 7.5 16.5" fill="none" stroke="#0284c7" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="16.5 7.5 21 12 16.5 16.5" fill="none" stroke="#0284c7" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <line class="slash" x1="13.8" y1="5.5" x2="10.2" y2="18.5" stroke="#38bdf8" stroke-width="2.1" stroke-linecap="round"/>
+</svg>

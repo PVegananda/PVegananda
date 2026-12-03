@@ -10,7 +10,7 @@
   <br>
 
   <p>
-    <a href="https://pvegananda.web.id"><img src="https://img.shields.io/badge/Portfolio-pvegananda.web.id-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+    <a href="https://pvegananda.web.id"><img src="https://img.shields.io/badge/Portfolio-pvegananda.web.id-0284c7?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Portfolio"></a>
     <a href="https://linkedin.com/in/pvegananda"><img src="https://img.shields.io/badge/LinkedIn-Pasyah%20Vegananda-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
     <a href="mailto:pvegananda@gmail.com"><img src="https://img.shields.io/badge/Email-pvegananda%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
     <a href="https://youtube.com/@pvegananda"><img src="https://img.shields.io/badge/YouTube-%40pvegananda-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
@@ -20,24 +20,23 @@
 
 ---
 
-## 👋 Hi, I'm Pasyah Vegananda!
+## <img src="./assets/icons/prompt.svg" width="22" height="22" align="absmiddle" alt=""> Hi, I'm Pasyah Vegananda
 
-I am a **Full-Stack Web Architect & Applied AI Engineer** based in **Jakarta, Indonesia (UTC+7)**. I specialize in engineering high-throughput enterprise web applications and deploying lightweight, low-latency machine learning pipelines for real-world production systems.
+I am a **Full-Stack Web Architect & Applied AI Engineer** based in **Jakarta, Indonesia (UTC+7)**. I engineer high-throughput enterprise web platforms and deploy lightweight, low-latency machine learning pipelines for production environments.
 
-- 🏗️ **Full-Stack Web & Distributed Systems:** Designing modular, reactive web platforms and high-performance APIs with **PHP 8.4, Laravel 12, React 19, TypeScript 5, Inertia.js 2.0**, and **MySQL / PostgreSQL**.
-- 🧠 **Applied Machine Learning & Inference Lab:** Benchmarking quantized transformer throughput (**FP16 vs INT8**), clinical ML risk screening (**OASIS-1**), parameter-efficient fine-tuning (**LoRA / QLoRA**), and **NLP** sentiment engines using **PyTorch, Hugging Face, Scikit-Learn**, and **Gradio 5**.
-- ⚡ **Engineering Ethos:** Clean Architecture · Sub-100ms API Latency Targets · Zero-Trust Security · Pragmatic Quantized AI.
-- 🌐 **Explore Live Work & Case Studies:** [**pvegananda.web.id**](https://pvegananda.web.id)
-- 📫 **Direct Inquiries & Collaboration:** [**pvegananda@gmail.com**](mailto:pvegananda@gmail.com)
+- **Full-Stack Web & Distributed Systems** — Designing modular, reactive web applications and high-performance APIs with **PHP 8.4, Laravel 12, React 19, TypeScript 5, Inertia.js 2.0**, and **MySQL / PostgreSQL**.
+- **Applied Machine Learning & Inference Lab** — Benchmarking quantized transformer throughput (**FP16 vs INT8**), clinical ML risk screening (**OASIS-1**), parameter-efficient fine-tuning (**LoRA / QLoRA**), and **NLP** sentiment engines using **PyTorch, Hugging Face, Scikit-Learn**, and **Gradio 5**.
+- **Engineering Standards** — Clean Architecture · Sub-100ms API Latency Targets · Zero-Trust Security · Pragmatic Quantized AI.
+- **Portfolio & Live Case Studies** — [**pvegananda.web.id**](https://pvegananda.web.id) · Direct inquiries: [**pvegananda@gmail.com**](mailto:pvegananda@gmail.com)
 
 ---
 
-## 🛠️ Dual-Core Tech Stack & Ecosystem
+## <img src="./assets/icons/stack.svg" width="21" height="21" align="absmiddle" alt=""> Dual-Core Tech Stack & Ecosystem
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌐 Full-Stack Web &amp; Cloud Systems</h3>
+      <h3><img src="./assets/icons/web-core.svg" width="18" height="18" align="absmiddle" alt=""> Full-Stack Web &amp; Cloud Systems</h3>
       <p>
         <img src="https://img.shields.io/badge/PHP-8.4%2B-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP 8.4+">
         <img src="https://img.shields.io/badge/Laravel-12-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel 12">
@@ -59,7 +58,7 @@ I am a **Full-Stack Web Architect & Applied AI Engineer** based in **Jakarta, In
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 Applied AI &amp; Computational Lab</h3>
+      <h3><img src="./assets/icons/ai-core.svg" width="18" height="18" align="absmiddle" alt=""> Applied AI &amp; Computational Lab</h3>
       <p>
         <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+">
         <img src="https://img.shields.io/badge/PyTorch-2.0%2B-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
@@ -70,7 +69,7 @@ I am a **Full-Stack Web Architect & Applied AI Engineer** based in **Jakarta, In
         <img src="https://img.shields.io/badge/IBM_Watson-NLP-1261FE?style=flat-square&logo=ibm&logoColor=white" alt="IBM Watson NLP">
         <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
         <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
-        <img src="https://img.shields.io/badge/Java-Android_SQLite-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java Android">
+        <img src="https://img.shields.io/badge/Android_SDK-Java_%2F_SQLite-3DDC84?style=flat-square&logo=android&logoColor=111827" alt="Android Java SQLite">
       </p>
       <ul>
         <li>FP16 vs INT8 quantized LLM memory &amp; throughput benchmarking</li>
@@ -84,9 +83,9 @@ I am a **Full-Stack Web Architect & Applied AI Engineer** based in **Jakarta, In
 
 ---
 
-## 🚀 Featured Repositories & Engineering Labs
+## <img src="./assets/icons/git-lab.svg" width="21" height="21" align="absmiddle" alt=""> Featured Repositories & Engineering Labs
 
-### 🌐 Full-Stack Web Systems
+### <img src="./assets/icons/web-core.svg" width="17" height="17" align="absmiddle" alt=""> Full-Stack Web Systems
 
 | Repository | Architecture & Overview | Core Stack |
 | :--- | :--- | :--- |
@@ -94,7 +93,7 @@ I am a **Full-Stack Web Architect & Applied AI Engineer** based in **Jakarta, In
 | **[bengtix](https://github.com/PVegananda/bengtix)** | Modern event ticketing & seat reservation platform handling event discovery, transactional booking, and organizer operations. | `Laravel 12` `PHP 8.3` `Blade` `Tailwind CSS` |
 | **[SupportFlow](https://github.com/PVegananda/SupportFlow)** | Enterprise help desk & customer SLA management system automating ticket triage, escalations, and agent workflows. | `Laravel 12` `PHP 8.3` `MySQL` `Tailwind CSS` |
 
-### 🧠 Applied AI, Mobile & Scientific Computing
+### <img src="./assets/icons/ai-core.svg" width="17" height="17" align="absmiddle" alt=""> Applied AI, Mobile & Scientific Computing
 
 | Repository | Research & Engineering Focus | Core Stack |
 | :--- | :--- | :--- |
@@ -106,18 +105,18 @@ I am a **Full-Stack Web Architect & Applied AI Engineer** based in **Jakarta, In
 
 ---
 
-## 🌍 Selected Live Production Deployments
+## <img src="./assets/icons/live-radar.svg" width="21" height="21" align="absmiddle" alt=""> Selected Live Production Deployments
 
-- 🌐 **[Personal Engineering Portfolio](https://pvegananda.web.id)** — Official dual-core portfolio & live repository explorer (`pvegananda.web.id`)
-- ✈️ **[Angkasa Tour Indonesia](https://angkasatour.biz.id)** — Commercial travel & airline ticketing operations portal (`angkasatour.biz.id`)
-- 🔬 **[LLM Quantization Telemetry Lab](https://pasyahvegananda-benchmark-kuantisasi-llm.pages.dev)** — Interactive INT8 / INT4 / FP16 model benchmark explorer
-- 🏛️ **[New Mind Madiun](https://newmindmadiun.my.id)** — Regional civic & community movement platform (`newmindmadiun.my.id`)
-- 🔐 **[Cryptographic Algorithm Simulator](https://crypto-simulasi-pasyahwivegananda.pages.dev)** & **[Ciphertext Security IDE](https://idechipertext-pasyah.pages.dev)** — Interactive block-cipher & cryptanalysis workstations
-- 🎓 **[Sekhoz Academy LMS](https://sekhoz-academy.pages.dev)** — Modular learning management & curriculum delivery platform
+- <img src="./assets/icons/dot-live.svg" width="12" height="12" align="absmiddle" alt=""> **[Personal Engineering Portfolio](https://pvegananda.web.id)** — Official dual-core portfolio & live repository explorer (`pvegananda.web.id`)
+- <img src="./assets/icons/dot-live.svg" width="12" height="12" align="absmiddle" alt=""> **[Angkasa Tour Indonesia](https://angkasatour.biz.id)** — Commercial travel & airline ticketing operations portal (`angkasatour.biz.id`)
+- <img src="./assets/icons/dot-live.svg" width="12" height="12" align="absmiddle" alt=""> **[LLM Quantization Telemetry Lab](https://pasyahvegananda-benchmark-kuantisasi-llm.pages.dev)** — Interactive INT8 / INT4 / FP16 model benchmark explorer
+- <img src="./assets/icons/dot-live.svg" width="12" height="12" align="absmiddle" alt=""> **[New Mind Madiun](https://newmindmadiun.my.id)** — Regional civic & community movement platform (`newmindmadiun.my.id`)
+- <img src="./assets/icons/dot-live.svg" width="12" height="12" align="absmiddle" alt=""> **[Cryptographic Algorithm Simulator](https://crypto-simulasi-pasyahwivegananda.pages.dev)** & **[Ciphertext Security IDE](https://idechipertext-pasyah.pages.dev)** — Interactive block-cipher & cryptanalysis workstations
+- <img src="./assets/icons/dot-live.svg" width="12" height="12" align="absmiddle" alt=""> **[Sekhoz Academy LMS](https://sekhoz-academy.pages.dev)** — Modular learning management & curriculum delivery platform
 
 ---
 
-## 🧭 Engineering Lifecycle & Philosophy
+## <img src="./assets/icons/workflow.svg" width="21" height="21" align="absmiddle" alt=""> Engineering Lifecycle & Philosophy
 
 | Phase | Domain | Execution Standard |
 | :--- | :--- | :--- |
@@ -129,6 +128,6 @@ I am a **Full-Stack Web Architect & Applied AI Engineer** based in **Jakarta, In
 ---
 
 <div align="center">
-  <sub><b>Let's connect and build intelligent digital experiences together.</b></sub><br>
+  <sub><b>Available for Full-Stack &amp; AI Systems Engineering</b></sub><br>
   <sub><a href="https://pvegananda.web.id">pvegananda.web.id</a> • <a href="https://linkedin.com/in/pvegananda">LinkedIn</a> • <a href="mailto:pvegananda@gmail.com">pvegananda@gmail.com</a> • <a href="https://tiktok.com/@pvegananda">TikTok</a></sub>
 </div>
