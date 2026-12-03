@@ -1,0 +1,28 @@
+name: Validate Profile Assets
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate-svg:
+    name: Verify SVG XML Integrity
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate SVG files
+        run: |
+          python3 - <<'PY'
+          import glob
+          import xml.etree.ElementTree as ET
+
+          svg_files = sorted(glob.glob("assets/**/*.svg", recursive=True))
+          assert svg_files, "No SVG assets found under assets/"
+          for path in svg_files:
+              ET.parse(path)
+              print(f"Verified: {path}")
+          PY
